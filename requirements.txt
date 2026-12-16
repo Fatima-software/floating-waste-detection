@@ -1,0 +1,8 @@
+# Python 3.13, Google Colab with Tesla T4 (versions of the final test session)
+torch==2.14.1
+ultralytics==8.4.242
+opencv-python~=4.14.0
+numpy==2.4.6
+pandas==2.2.3
+matplotlib
+PyYAML
